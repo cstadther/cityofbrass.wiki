@@ -32,7 +32,7 @@ config.paperclip_defaults = {
     },
     s3_host_name: 'localhost:9000',
     s3_options: {
-      endpoint: "http://localgost:9000", # for aws-sdk
+      endpoint: "http://localhost:9000", # for aws-sdk
       force_path_style: true # for aws-sdk (required for minio)
     },
     url: ':s3_path_url',
